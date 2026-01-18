@@ -1,0 +1,86 @@
+
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    .navbar {
+      margin-bottom: 0;
+      background-color: #000;
+      border: none;
+    }
+    .navbar-brand span {
+      color: #ffb700;
+    }
+    .navbar-brand strong {
+      color:white;
+    }
+    #nav a{
+        color: white;
+    }
+    .hero {
+      background: linear-gradient(135deg, #000 0%, #1a1a1a 100%);
+      padding: 80px 15px;
+    }
+    .hero h1 {
+      font-size: 60px;
+      font-weight: bold;
+    }
+    .btn-yellow {
+      background-color: #ffb700;
+      color: #000;
+      font-weight: bold;
+      border-radius: 25px;
+      padding: 10px 25px;
+    }
+    .btn-yellow:hover {
+      background-color: #ffc933;
+    }
+    .btn-outline {
+      border: 2px solid #fff;
+      color: #fff;
+      border-radius: 25px;
+      padding: 10px 25px;
+      font-weight: bold;
+    }
+    .btn-outline:hover {
+      color: #ffb700;
+      border-color: #ffb700;
+    }
+    .car-card {
+      background-color: #1a1a1a;
+      border-radius: 8px;
+      padding: 20px;
+      transition: all 0.3s ease;
+      min-height: 450px;
+    }
+    .car-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+    }
+    .car-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+    .text-yellow {
+      color: #ffb700;
+    }
+    footer {
+      background-color: #000;
+      padding: 50px 0;
+    }
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+    footer ul li a {
+      color: #aaa;
+      text-decoration: none;
+    }
+    footer ul li a:hover {
+      color: #ffb700;
+    }
+  
